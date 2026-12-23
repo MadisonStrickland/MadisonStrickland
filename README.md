@@ -1,16 +1,32 @@
-## Hi there 👋
+# Yo, I'm MadisonStrickland
 
-<!--
-**MadisonStrickland/MadisonStrickland** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer · Writing more PHP
 
-Here are some ideas to get you started:
+> Hey folks! I'm a product engineer who enjoys surfing. Enjoys writing Python & FastAPI. Speaks French & Slovak. Collecting side projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** JavaScript & Node.js, Go & PostgreSQL, JavaScript & React, Python & Django, Go, C++ & Python
+
+### On my radar
+
+- performance
+- automation
+- Linux
+
+### Off the clock
+
+- ⚡ I still keep a TODO.txt.
+
+### Right now
+
+- 🔨 Building a static site generator
+- 🧪 Exploring distributed systems
+- 📍 Around New Haven, CT
+
+### A few things about me
+
+- ⚡ Enjoys meditation and fishing
+- 🌱 Learning Russian and Hindi
+
+---
+
+_Programs must be written for people to read. — Harold Abelson_
